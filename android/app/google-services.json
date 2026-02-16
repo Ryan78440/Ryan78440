@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "878001558360",
+    "project_id": "legaacy-beats-318",
+    "storage_bucket": "legaacy-beats-318.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:878001558360:android:f248ccb2b98cfc9b194b2d",
+        "android_client_info": {
+          "package_name": "com.legaacy.legaacy_beats_318"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOpJNVBHaw4ERjPWCSRADNSkHk4JEyN4s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
